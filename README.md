@@ -1,7 +1,7 @@
 # One Private Bit per User for Heavy-Tailed Mean Estimation
 
-How many users are needed for private mean estimation when each holds several heavy-tailed observations? We characterize the tradeoff between additional users and additional observations per user. A one-bit mechanism uses phase information to estimate the mean without transmitting a sample average.
+How much does an extra observation help when a user can send only one private bit? We characterize the number of users needed to estimate a heavy-tailed mean under directional moment bounds. For unequal sample counts and privacy levels, a constraint at each accuracy scale captures both localization and estimation.
 
-Keywords: user-level local privacy, heavy tails, mean estimation, one-bit communication
+Keywords: local differential privacy, heavy-tailed mean estimation, one-bit communication, heterogeneous users
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/one-private-bit-per-user-for-heavy-tailed-mean-estimation.html)
+[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/one-private-bit-per-user-for-heavy-tailed-mean-estimation.html) | [Archived PDF](main_old_20261224.pdf)
