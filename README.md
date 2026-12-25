@@ -4,4 +4,4 @@ How much does an extra observation help when a user can send only one private bi
 
 Keywords: local differential privacy, heavy-tailed mean estimation, one-bit communication, heterogeneous users
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/one-private-bit-per-user-for-heavy-tailed-mean-estimation.html) | [Archived PDF](main_old_20261224.pdf)
+[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/one-private-bit-per-user-for-heavy-tailed-mean-estimation.html) | [DOI](https://doi.org/10.5281/zenodo.25617271) | [Archived PDF](main_old_20261224.pdf)
