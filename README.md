@@ -1,6 +1,8 @@
 # One Private Bit per User for Heavy-Tailed Mean Estimation
 
-How much does an extra observation help when a user can send only one private bit? We characterize the number of users needed to estimate a heavy-tailed mean under directional moment bounds. For unequal sample counts and privacy levels, a constraint at each accuracy scale captures both localization and estimation.
+How many users are needed to estimate a heavy-tailed population mean under user-level local differential privacy?
+
+For vector observations with bounded directional moments of order greater than one, we characterize how the answer depends on dimension, accuracy, privacy and the number of independent observations per user. The result identifies when collecting more observations from each user can improve accuracy only by a constant factor. A noninteractive protocol sending one private bit per user matches the optimal user count even at high confidence. For moment orders up to two, a multiscale capacity condition characterizes when noninteractive estimation remains feasible with unequal sample counts and privacy levels across users.
 
 Keywords: local differential privacy, heavy-tailed mean estimation, one-bit communication, heterogeneous users
 
